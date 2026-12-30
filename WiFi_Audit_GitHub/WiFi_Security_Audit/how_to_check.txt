@@ -1,0 +1,14 @@
+HOW TO FIND EACH ANSWER
+The router address is often 192.168.0.1 or 192.168.1.1 (see the router sticker).
+Menu names differ between routers.
+
+1. Wi-Fi password: is it 12 or more characters and hard to guess?
+2. WPA2 / WPA3: look under Wireless or Wi-Fi, then Security.
+3. Admin password: does the default one on the sticker still log you in?
+   If it does, answer n.
+4. Firmware: look under System, Administration or Maintenance.
+5. WPS: look under Wireless or WPS.
+6. Unknown devices: look under Connected Devices or Client List.
+
+If you cannot check something, answer n for questions 1 to 4 and
+y for questions 5 and 6. In your report, write "could not check".

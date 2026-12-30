@@ -1,0 +1,27 @@
+PROJECT: HOME WI-FI SECURITY AUDIT
+Name:
+Date:
+
+1. Introduction
+A security audit checks a system for weak points. In this project,
+the security settings of a home Wi-Fi network are checked.
+
+2. Aim
+To find weak settings and suggest how to fix them.
+
+3. Tools used
+Router settings page and Python.
+
+4. Method
+Six settings are checked by hand. Each answer is entered into a Python
+program, which marks it Safe or Not safe.
+
+5. Results
+(Paste the contents of audit_report.txt here.)
+
+6. Limitations
+Only six basic settings are checked, and the results depend on the
+answers typed in.
+
+7. Conclusion
+(Write whether the Wi-Fi is safe and what should be fixed.)
